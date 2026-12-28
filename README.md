@@ -1,5 +1,5 @@
 <img src="assets/en-tete.svg" alt="Toji, développement assisté par Claude Code" width="100%">
-<p align="center"><a href="https://www.tojiisamaa.com"><img src="assets/btn-site.svg" alt="Mon site" width="32%"></a> <a href="https://discord.gg/psYwfaZ"><img src="assets/btn-chaligang.svg" alt="Le Chaligang, rejoindre le Discord" width="32%"></a> <a href="https://discord.gg/umhVDrwSyY"><img src="assets/btn-14e.svg" alt="14e Division, rejoindre le Discord" width="32%"></a></p><!-- scan:ok -->
+<p align="center"><a href="https://www.tojiisamaa.com"><img src="assets/btn-site.svg" alt="Mon site" width="29.8%"></a><img src="assets/espace.svg" width="5%" height="1" alt=""><a href="https://discord.gg/psYwfaZ"><img src="assets/btn-chaligang.svg" alt="Le Chaligang, rejoindre le Discord" width="29.8%"></a><img src="assets/espace.svg" width="5%" height="1" alt=""><a href="https://discord.gg/umhVDrwSyY"><img src="assets/btn-14e.svg" alt="14e Division, rejoindre le Discord" width="29.8%"></a></p><!-- scan:ok -->
 
 <img src="assets/banniere-cadre.svg" alt="Deux mains, une pièce qui tourne entre elles" width="100%">
 <img src="assets/graphe.svg" alt="Activité de développement sur douze mois" width="100%">
